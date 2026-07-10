@@ -104,7 +104,7 @@ chrono-shift/
 🏁 How to Run Locally
 bash
 # Clone the repository
-git clone https://github.com//chrono-shift.git
+git clone [https://github.com//chrono-shift.git](https://github.com/DailyP549/parsewave-gamejam-2026.git)]
 
 # Navigate to the folder
 cd chrono-shift
