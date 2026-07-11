@@ -1,150 +1,343 @@
-⏳ Chrono Shift - AI-Powered Time-Travel Platformer
-Live Demo: https://teleport.oneapp.dev/
-Status: 🟢 Playable & Deployed
+# ⏳ Chrono Shift – AI-Powered Time Travel Platformer
 
-https://img.shields.io/badge/%E2%96%B6-Play%2520Now-brightgreen
-https://img.shields.io/badge/%F0%9F%A4%96-AI%2520Powered-purple
-https://img.shields.io/badge/%F0%9F%8F%86-AI%2520Game%2520Hackathon%25202026-blue
+> **Built for the AI Game Hackathon 2026**
 
-🎮 Game Overview
-Chrono Shift is a 2D platformer built for the AI Game Hackathon 2026. You control ECHO-7, a time-traveling agent who can switch between Past and Future timelines to solve puzzles, collect coins, and escape the sandbox.
+[![Play Now](https://img.shields.io/badge/▶-Play%20Now-brightgreen)](https://teleport.oneapp.dev/)
+![AI Powered](https://img.shields.io/badge/🤖-AI%20Powered-purple)
+![Hackathon](https://img.shields.io/badge/🏆-AI%20Game%20Hackathon%202026-blue)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5\&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript\&logoColor=black)
 
-🎯 Core Mechanic: Timeline Switching
-Press T to instantly shift between two versions of the same level:
+## 🎮 Live Demo
 
-Past: Broken bridges, blocked paths, red-tinted world
+### 👉 https://teleport.oneapp.dev/
 
-Future: Repaired bridges, new platforms, green-tinted world
+No installation required. Open the link and start playing in any modern browser.
 
-Your goal: Reach the glowing portal at the end of each level by cleverly using both timelines.
+---
 
-🕹️ Controls
-Key	Action	AI-Assisted Feature
-← → / A D	Move left/right	❌
-SPACE / J	Jump	✅ (J is AI-added alt control)
-S	⚡ Speed Boost (sprint with particles)	✅
-K	▶ Auto-Run (toggle)	✅
-T	Switch between Past & Future	❌
-P	Pause game	❌
-🤖 AI-Assisted Features
-This game was built with AI agents. All AI interactions are logged and traceable.
+# 📖 Overview
 
-Feature	AI Role	Benefit
-Speed Boost (S)	Generated particle effects & speed lines	Added excitement & flow
-Auto-Run (K)	Implemented toggle logic with visual feedback	Enables one-handed/speedrun play
-Alt Jump (J)	Added key binding & trace logging	Improved accessibility
-AI Trace Logging	Designed full audit trail system	Full hackathon compliance
-💡 View AI Traces: Press F12 → Console → Type JSON.parse(localStorage.getItem('aiTraces'))
+**Chrono Shift** is a browser-based 2D platformer where you play as **ECHO-7**, a time-traveling agent trapped inside a collapsing digital sandbox.
 
-🏆 Leaderboard & Scoring
-Coins: +10 points each (collect all for bonus!)
+The core gameplay revolves around instantly switching between two timelines:
 
-Lives: Start with 3 (❤️) - lose one per enemy hit
+* 🔴 **Past**
+* 🟢 **Future**
 
-Scores: Automatically saved to your browser's localStorage
+Each timeline changes the world around you.
 
-Top 10 scores displayed on the menu
+Broken bridges become repaired.
 
-🧩 Level Design
-Level	Theme	Puzzle	Coins
-1 - The Lobby	Broken bridge	Switch to Future to repair	5
-2 - The Archive	Blocked path	Switch to Future to remove blocks	6
-3 - The Exit	Complex maze	Multiple timeline switches needed	10
-🛠️ Tech Stack
+Blocked paths disappear.
 
+Platforms appear or vanish.
 
+The player must intelligently switch timelines to solve puzzles, avoid enemies, collect coins, and finally reach the exit portal.
 
+---
 
+# 🎯 Core Mechanic — Timeline Switching
 
+Press **T** at any time to shift between timelines.
 
+### 🔴 Past
 
+* Broken bridges
+* Damaged world
+* Blocked routes
+* Red atmosphere
 
-Layer	Technology
-Frontend	HTML5, CSS3, Vanilla JS
-Rendering	Canvas 2D API
-Storage	localStorage (scores + AI traces)
-AI Tools	Claude 3.5 Sonnet, Cursor AI, GitHub Copilot
-🚀 Play Now!
-Click here to play → https://teleport.oneapp.dev/
-No installation needed - works in any modern browser (Chrome, Firefox, Edge, Safari).
+### 🟢 Future
 
-📊 AI Development Traces
-Session Summary
-Total AI Interactions: 47+
+* Restored structures
+* New platforms
+* Open pathways
+* Green atmosphere
 
-AI-Generated Code: ~320 lines
+Learning when to switch timelines is the key to completing every level.
 
-Features Added: 4 (Speed Boost, Auto-Run, Alt Jump, Trace System)
+---
 
-Time Saved: ~40%
+# 🕹️ Controls
 
-Key AI Prompts Used
-json
-[
-  "Add a speed boost feature with S key",
-  "Add J as alternative jump key",
-  "Create auto-run toggle with K key",
-  "Add AI trace logging for hackathon submission"
-]
-Sample AI Trace Entry
-json
+| Key           | Action                                              |
+| ------------- | --------------------------------------------------- |
+| **← → / A D** | Move                                                |
+| **SPACE**     | Jump                                                |
+| **J**         | Alternative Jump *(AI-added accessibility feature)* |
+| **S**         | Speed Boost                                         |
+| **K**         | Toggle Auto Run                                     |
+| **T**         | Switch Timeline                                     |
+| **P**         | Pause                                               |
+
+---
+
+# 🤖 AI-Powered Features
+
+This game was developed with the assistance of AI coding agents.
+
+Every AI-assisted feature is fully traceable for hackathon compliance.
+
+| Feature                | AI Contribution                             | Benefit                  |
+| ---------------------- | ------------------------------------------- | ------------------------ |
+| ⚡ Speed Boost          | Generated movement logic & particle effects | Faster traversal         |
+| ▶ Auto Run             | Toggle system & visual feedback             | One-handed gameplay      |
+| ⬆ Alternative Jump (J) | Added accessibility controls                | Better player experience |
+| 📋 AI Trace Logger     | Automatic audit trail                       | Complete AI transparency |
+
+---
+
+# 📊 AI Development Traces
+
+Every AI-generated feature is recorded locally.
+
+Open Developer Tools (**F12**) and run:
+
+```javascript
+JSON.parse(localStorage.getItem("aiTraces"))
+```
+
+Example trace:
+
+```json
 {
   "timestamp": "2026-07-10T14:32:18.123Z",
   "action": "speed_boost_activated",
-  "details": { "player": "Player", "level": 2 },
+  "details": {
+    "level": 2,
+    "player": "ECHO-7"
+  },
   "sessionId": "abc123"
 }
-📁 Repository Structure
-text
+```
+
+---
+
+# 🏆 Gameplay
+
+### 🎯 Objective
+
+Reach the glowing portal at the end of every level.
+
+Along the way:
+
+* Collect every coin
+* Avoid enemies
+* Switch timelines strategically
+* Solve environmental puzzles
+
+---
+
+# ❤️ Lives System
+
+Players begin with **3 lives**.
+
+Every enemy collision removes one life.
+
+Lose all lives and restart the level.
+
+---
+
+# 💰 Scoring
+
+* 🪙 Coin = **+10 Points**
+* Scores are saved automatically
+* Top 10 leaderboard stored using **localStorage**
+
+---
+
+# 🧩 Levels
+
+## Level 1 — The Lobby
+
+* Learn timeline switching
+* Repair broken bridge
+* Collect 5 coins
+
+---
+
+## Level 2 — The Archive
+
+* Navigate blocked corridors
+* Future timeline opens hidden paths
+* Collect 6 coins
+
+---
+
+## Level 3 — The Exit
+
+* Multiple timeline switches
+* Platform puzzle
+* Enemy avoidance
+* Collect 10 coins
+* Escape through the final portal
+
+---
+
+# 🛠 Technology Stack
+
+| Layer      | Technology                                   |
+| ---------- | -------------------------------------------- |
+| Frontend   | HTML5                                        |
+| Styling    | CSS3                                         |
+| Game Logic | Vanilla JavaScript                           |
+| Rendering  | Canvas 2D API                                |
+| Storage    | localStorage                                 |
+| AI Tools   | Claude 3.5 Sonnet, Cursor AI, GitHub Copilot |
+
+---
+
+# 📁 Project Structure
+
+```
 chrono-shift/
-├── index.html              # Complete single-file game
-├── README.md              # This file
-├── AI-TRACES.md           # Full AI development traces
-└── .cursorrules           # AI agent configuration
-🏁 How to Run Locally
-bash
-# Clone the repository
-git clone [https://github.com//chrono-shift.git](https://github.com/DailyP549/parsewave-gamejam-2026.git)]
+│
+├── index.html          # Complete game
+├── README.md           # Documentation
+├── AI-TRACES.md        # AI development logs
+└── .cursorrules        # Cursor AI configuration
+```
 
-# Navigate to the folder
-cd chrono-shift
+---
 
-# Open in your browser
-open index.html  # macOS
-start index.html # Windows
-xdg-open index.html # Linux
-No server needed! Just open the file and play.
+# 🚀 Running Locally
 
-🤝 Contributing
-This game was built for a hackathon, but contributions are welcome!
+Clone the repository:
 
-Fork the repo
+```bash
+git clone https://github.com/DailyP549/parsewave-gamejam-2026.git
+```
 
-Create a branch (git checkout -b feature/amazing-feature)
+Navigate into the project:
 
-Commit changes (git commit -m 'Add amazing feature')
+```bash
+cd parsewave-gamejam-2026
+```
 
-Push to branch (git push origin feature/amazing-feature)
+Open the game:
 
-Open a Pull Request
+### Windows
 
-📝 License
-MIT License - See LICENSE for details.
+```bash
+start index.html
+```
 
-🙏 Acknowledgments
-AI Agents: Claude 3.5 Sonnet, Cursor AI, GitHub Copilot
+### macOS
 
-Hackathon Organizers: AI Game Hackathon 2026
+```bash
+open index.html
+```
 
-Inspiration: Classic platformers with time-manipulation mechanics
+### Linux
 
-📬 Contact
-Live Game: https://teleport.oneapp.dev/
+```bash
+xdg-open index.html
+```
 
-Issues: GitHub Issues
+No web server or installation is required.
 
-Hackathon Submission: AI Game Hackathon 2026
+---
 
-Built with 🤖 AI Agents for the AI Game Hackathon 2026
-Play now at teleport.oneapp.dev!
+# 📈 AI Development Summary
 
+| Metric                           | Value      |
+| -------------------------------- | ---------- |
+| AI Interactions                  | 47+        |
+| AI Generated Code                | ~320 Lines |
+| AI Features Added                | 4          |
+| Estimated Development Time Saved | ~40%       |
+
+---
+
+# 💡 Example AI Prompts
+
+```text
+Add a speed boost feature using the S key.
+
+Implement auto-run toggle with K.
+
+Add J as an alternative jump control.
+
+Create an AI trace logging system for hackathon compliance.
+```
+
+---
+
+# 🌟 Highlights
+
+* ⏳ Time travel gameplay
+* 🧩 Puzzle-solving platformer
+* ⚡ Speed boost
+* ▶ Auto-run mode
+* ♿ Accessibility controls
+* 🏆 Local leaderboard
+* 💾 Save system
+* 🤖 AI-assisted development
+* 📋 AI trace logging
+* 🌐 Browser-based with zero installation
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a new branch
+
+```bash
+git checkout -b feature/amazing-feature
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Add amazing feature"
+```
+
+4. Push to GitHub
+
+```bash
+git push origin feature/amazing-feature
+```
+
+5. Open a Pull Request
+
+---
+
+# 📜 License
+
+Released under the **MIT License**.
+
+---
+
+# 🙏 Acknowledgements
+
+Special thanks to:
+
+* 🤖 Claude 3.5 Sonnet
+* 🤖 Cursor AI
+* 🤖 GitHub Copilot
+* 🏆 AI Game Hackathon 2026 Organizers
+
+---
+
+# 📬 Links
+
+🎮 **Play Online**
+
+https://teleport.oneapp.dev/
+
+📂 **GitHub Repository**
+
+https://github.com/DailyP549/parsewave-gamejam-2026
+
+---
+
+## ⭐ If you enjoyed Chrono Shift, consider giving the repository a star!
+
+**Built with ❤️ and 🤖 AI for the AI Game Hackathon 2026.**
+
+If you'd like, I can also Create a hackathon-winning README with GIF banners, screenshots, badges, feature cards, and a cleaner layout that looks more impressive on GitHub.
